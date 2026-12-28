@@ -12,7 +12,7 @@ class LangChainSettings:
     DEFAULT_TEMPERATURE: float = 0.7
     LOW_TEMPERATURE: float = 0.1
     MAX_RETRIES: int = 3
-    REASONING_EFFORT: str = "none"
+    REASONING_EFFORT: str = "medium"
 
     SQLITE_DB_PATH: str = "data/chat_history.db"
     CHROMADB_PATH: str = "./data/langchain_chroma"
